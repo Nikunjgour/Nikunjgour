@@ -8,12 +8,21 @@ Lately I’ve been building **DocMind**, where you can ask a question about a PD
 
 ## Selected projects
 
-| Project | What you can do | Built with |
-| :--- | :--- | :--- |
-| [**DocMind RAG**](https://github.com/Nikunjgour/Docmind-RAG) | Ask questions about PDFs and text files, watch answers stream in and inspect page citations. | React, Express, Gemini, Atlas Vector Search |
-| [**ShaadiPage**](https://github.com/Nikunjgour/Sadhipage) · [Live demo ↗](https://sadhipage.vercel.app/) | Turn wedding details into a website, collect RSVPs and track guest responses. | React, Node.js, MongoDB, Gemini |
-| [**SkyBook**](https://github.com/Nikunjgour/skybook) · [Live demo ↗](https://skybook-two.vercel.app/) | Search flights, check seat availability by date and manage bookings. | Next.js, TypeScript, Tailwind CSS, MongoDB |
-| [**MagicPages**](https://github.com/Nikunjgour/MAGIC_PAGES) | Turn a photo and a story template into a personalized, printable coloring page. | React, Express, MongoDB, Cloudinary |
+[**DocMind RAG**](https://github.com/Nikunjgour/Docmind-RAG)  
+Ask questions about PDFs and text files, watch answers stream in and inspect page citations.  
+*React, Express, Gemini, Atlas Vector Search*
+
+[**ShaadiPage**](https://github.com/Nikunjgour/Sadhipage) · [Live demo ↗](https://sadhipage.vercel.app/)  
+Turn wedding details into a website, collect RSVPs and track guest responses.  
+*React, Node.js, MongoDB, Gemini*
+
+[**SkyBook**](https://github.com/Nikunjgour/skybook) · [Live demo ↗](https://skybook-two.vercel.app/)  
+Search flights, check seat availability by date and manage bookings.  
+*Next.js, TypeScript, Tailwind CSS, MongoDB*
+
+[**MagicPages**](https://github.com/Nikunjgour/MAGIC_PAGES)  
+Turn a photo and a story template into a personalized, printable coloring page.  
+*React, Express, MongoDB, Cloudinary*
 
 ## Tools I use
 
