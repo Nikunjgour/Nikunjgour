@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="250" viewBox="0 0 1120 250" role="img" aria-labelledby="title desc">
+  <title id="title">Nikunj Gour — Full-stack developer</title>
+  <desc id="desc">A stack of three translucent layers with a code symbol on top, against a deep blue grid.</desc>
+  <defs>
+    <linearGradient id="base" x1="0" y1="0" x2="1" y2="0.12">
+      <stop stop-color="#101927"/><stop offset="1" stop-color="#122c3f"/>
+    </linearGradient>
+    <linearGradient id="glass" x2="0.9" y2="0.7">
+      <stop stop-color="#2dd4bf" stop-opacity=".56"/><stop offset="1" stop-color="#2879b8" stop-opacity=".5"/>
+    </linearGradient>
+    <pattern id="dots" width="21" height="21" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#80b9da" opacity=".29"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1120" height="250" rx="22"/></clipPath>
+    <path id="plate" d="M-123 -6 L-13 -55 Q0 -61 13 -55 L123 -6 Q137 0 123 6 L13 55 Q0 61 -13 55 L-123 6 Q-137 0 -123 -6Z"/>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1120" height="250" fill="url(#base)"/>
+    <path d="M570 250 750 0H1120V250Z" fill="url(#dots)"/>
+    <path d="M62 47h53" stroke="#5eead4" stroke-width="6" stroke-linecap="round"/>
+    <g font-family="Inter,Segoe UI,Arial,sans-serif">
+      <text x="57" y="135" font-size="78" font-weight="700" letter-spacing="-3" fill="#f5f9ff">Nikunj Gour</text>
+      <text x="61" y="194" font-size="38" font-weight="500" fill="#96e9e2">Full-stack developer</text>
+    </g>
+    <g transform="translate(874 125)" stroke-width="2.4">
+      <g stroke="#639bbb" fill="none" stroke-width="1.5">
+        <path d="M-141 0h-58l-48 48h-58M141 0h37l54-54h48M0-75v-65M0 75v65"/>
+        <circle cx="-305" cy="48" r="5" fill="#5eead4"/><circle cx="178" cy="0" r="5" fill="#5eead4"/>
+      </g>
+      <use href="#plate" y="43" fill="#173354" stroke="#588eca"/>
+      <use href="#plate" fill="#185269" stroke="#5cbdd6"/>
+      <use href="#plate" y="-43" fill="#102638" stroke="#73f7db"/>
+      <use href="#plate" y="-43" fill="url(#glass)"/>
+      <path d="M-25-55l-21 12 21 12m50-24 21 12-21 12M9-63-9-23" stroke="#d5fff9" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+    </g>
+  </g>
+</svg>
