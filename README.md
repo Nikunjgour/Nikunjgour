@@ -1,35 +1,29 @@
 ![Nikunj Gour — Full-stack developer](./assets/profile.svg)
 
-I’m a computer science student building web apps with React, Node.js and MongoDB. I like working on both sides of a feature, from the first click in the browser to the data stored behind it.
+## 👋 About Me
 
-Lately I’ve been building **DocMind**, where you can ask a question about a PDF and check the exact passage behind the answer.
+I’m a computer science student building full-stack web apps with React, Next.js and Node.js. I enjoy designing interfaces, building APIs and exploring how AI can help people work with documents and images.
 
-**Open to internships and full-time developer roles** · [Connect on LinkedIn ↗](https://www.linkedin.com/in/nikunj-gour-84589037b/)
+**Open to internships and full-time developer roles.**
 
-## Selected projects
+## 🌐 Socials
 
-[**DocMind RAG**](https://github.com/Nikunjgour/Docmind-RAG)  
-Ask questions about PDFs and text files, watch answers stream in and inspect page citations.  
-*React, Express, Gemini, Atlas Vector Search*
+[![Instagram · @alwaysnikunj.03](./assets/badges/instagram.svg)](https://www.instagram.com/alwaysnikunj.03/) [![LinkedIn · Nikunj Gour](./assets/badges/linkedin.svg)](https://www.linkedin.com/in/nikunj-gour-84589037b/) [![Email · nikunjgour07@gmail.com](./assets/badges/gmail.svg)](mailto:nikunjgour07@gmail.com)
+
+## 💻 Tech Stack
+
+![HTML5](./assets/badges/html5.svg) ![CSS](./assets/badges/css.svg) ![JavaScript](./assets/badges/javascript.svg) ![TypeScript](./assets/badges/typescript.svg) ![React](./assets/badges/react.svg) ![Next.js](./assets/badges/nextdotjs.svg) ![Tailwind CSS](./assets/badges/tailwindcss.svg) ![Vite](./assets/badges/vite.svg) ![Node.js](./assets/badges/nodedotjs.svg) ![Express](./assets/badges/express.svg) ![MongoDB](./assets/badges/mongodb.svg) ![Mongoose](./assets/badges/mongoose.svg) ![JWT](./assets/badges/jsonwebtokens.svg) ![Gemini](./assets/badges/googlegemini.svg) ![Cloudinary](./assets/badges/cloudinary.svg) ![Git](./assets/badges/git.svg) ![npm](./assets/badges/npm.svg) ![Docker](./assets/badges/docker.svg) ![Postman](./assets/badges/postman.svg) ![Vercel](./assets/badges/vercel.svg)
+
+## 🚀 Selected Projects
 
 [**ShaadiPage**](https://github.com/Nikunjgour/Sadhipage) · [Live demo ↗](https://sadhipage.vercel.app/)  
-Turn wedding details into a website, collect RSVPs and track guest responses.  
-*React, Node.js, MongoDB, Gemini*
+Create a wedding website, collect RSVPs and track guest responses.
 
 [**SkyBook**](https://github.com/Nikunjgour/skybook) · [Live demo ↗](https://skybook-two.vercel.app/)  
-Search flights, check seat availability by date and manage bookings.  
-*Next.js, TypeScript, Tailwind CSS, MongoDB*
+Search flights, check seat availability and manage bookings.
+
+[**DocMind RAG**](https://github.com/Nikunjgour/Docmind-RAG)  
+Ask questions about documents and check the cited pages.
 
 [**MagicPages**](https://github.com/Nikunjgour/MAGIC_PAGES)  
-Turn a photo and a story template into a personalized, printable coloring page.  
-*React, Express, MongoDB, Cloudinary*
-
-## Tools I use
-
-**Frontend** · JavaScript, TypeScript, React, Next.js, Tailwind CSS  
-**Backend** · Node.js, Express, REST APIs, JWT, bcrypt  
-**Data & tooling** · MongoDB, Mongoose, Git, Docker, Postman
-
-## How I test my work
-
-For DocMind, I wrote a [retrieval benchmark](https://github.com/Nikunjgour/Docmind-RAG/tree/main/backend/eval) to check whether the right page comes back and whether the app declines unrelated questions. On a small sample handbook, one unrelated question slipped through. After tuning the similarity cutoff and the refusal prompt, the app declined all five on the rerun.
+Turn photos into personalized coloring pages ready to print.
